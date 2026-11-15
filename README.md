@@ -1,5 +1,10 @@
 # Laboratorio-C — Simulador Misión Artemis (Escenario 4)
 
+## Enlaces de entrega
+
+- **Repositorio:** https://github.com/TiagoKlatt/Laboratorio-C
+- **Video de presentación:** https://youtu.be/BFREWFG1g5E
+
 ## Integrantes y Comisión
 
 - **Universidad:** Universidad Tecnológica Nacional - Facultad Regional Resistencia (UTN FRRe)
